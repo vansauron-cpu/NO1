@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "geotechnical": {
+      "command": "python",
+      "args": [
+        "/path/to/NO1/src/geotechnical_mcp_server.py"
+      ],
+      "env": {},
+      "disabled": false
+    }
+  }
+}
